@@ -1,18 +1,26 @@
-CONTADOR ENERGISA — HTML DINÂMICO (versão 2)
+CONTADOR ENERGISA — PROJETO INTEGRADO COM NATAL VERDE
 
-1. Salve a logo na mesma pasta do index.html, com o nome exato logo.png.
-2. Abra index.html no navegador para testar.
-3. Para usar no PowerPoint: publique a pasta como site estático no Vercel (HTTPS).
-4. No Live Website Viewer, cole a URL publicada.
-5. Para abrir a prévia de data, adicione ?preview=1 ao endereço. Este painel só aparece nessa URL de teste.
+Arquivo de produção: index.html
+Simulador: demonstracao.html (abrir com ?teste=1 quando hospedado)
+Imagens natalinas: christmas_top.webp e christmas_bottom.webp
+Logo: adicione sua logo.png nesta mesma pasta.
 
-Funcionamento:
-- Dias até 31/12/2026, com base no calendário do fuso America/Sao_Paulo.
-- Saudação pela hora de Brasília, relógio e pensamento diário (30 mensagens autorais).
-- Cor do número por faixa de dias (45, 30, 15, 5).
-- Progresso desde 05/11/2026 até 31/12/2026.
-- Recalcula a cada 10 segundos e quando a página recupera foco.
-- Layout em HTML/CSS/SVG sem imagem de fundo, sem fontes externas ou bibliotecas.
-- Se logo.png não existir, aparece uma marca textual de substituição.
+O tema de Natal ativa automaticamente de 20 a 25 de dezembro, no fuso America/Sao_Paulo.
+O projeto preserva os demais temas: Carnaval, Páscoa, Festa Junina e Ano Novo,
+além das saudações por horário, contagem regressiva até 31/12/2026 e pensamento diário.
 
-OBSERVAÇÃO: O navegador/computador deve ficar ligado. O comportamento em modo apresentação depende do suplemento Live Website Viewer. Teste a virada em modo prévia antes de usar na TV.
+PUBLICAÇÃO:
+Envie TODOS os arquivos desta pasta juntos para a raiz do site no Vercel.
+Depois, atualize o endereço no Live Website Viewer (ou force uma atualização da página).
+Apenas trocar os arquivos em seu computador NÃO atualiza um site já publicado.
+
+TESTE:
+No simulador, ajuste a data para 23/12/2026 e escolha o horário desejado.
+Para ver o Natal após a vinheta de saudação, aguarde a animação terminar.
+
+OTIMIZAÇÃO:
+Imagens decorativas convertidas para WebP transparente, reduzindo o peso
+comparado aos PNGs originais para favorecer computadores mais modestos.
+
+Atenção: o navegador do ambiente de desenvolvimento bloqueou o teste visual.
+O comportamento no PowerPoint deve ser conferido após a publicação.
