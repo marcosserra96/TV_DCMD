@@ -227,9 +227,40 @@ footer{position:absolute;z-index:2;bottom:6%;left:6.2%;right:6.2%;display:flex;j
 @media(max-width:800px){.season-decor{opacity:.7!important}.season-label{font-size:10px}.xmas-top{width:min(62vw,520px)}.xmas-bottom{width:min(47vw,350px)}}
 @media(prefers-reduced-motion:reduce){#screen.theme-entrance .season-decor{animation:none}}
 
+
+/* NATAL PREMIUM — elementos separados e posicionamento de referência. */
+#screen[data-season="christmas"]{background:linear-gradient(122deg,#fffcf5 0%,#fdf9ed 54%,#f9f2dd 100%)}
+#screen[data-theme="morning"][data-season="christmas"]{background:linear-gradient(125deg,#fffefa,#fdf9ee 65%,#f8f2e2)}
+#screen[data-theme="afternoon"][data-season="christmas"]{background:linear-gradient(128deg,#fff8eb,#faefda 66%,#f4e7ca)}
+#screen[data-theme="night"][data-season="christmas"]{background:linear-gradient(155deg,#122a42,#173e4c 65%,#12392f)}
+#screen[data-season="christmas"]{--season:#15734d;--season-soft:rgba(21,115,77,.12)}
+#screen[data-theme="night"][data-season="christmas"]{--season:#edd28c;--season-soft:rgba(237,210,140,.14)}
+#screen[data-season="christmas"] .season-decor{opacity:1;overflow:hidden}
+#screen[data-season="christmas"] .xmas-top{display:block;position:absolute;left:15%;top:-1.5%;width:min(51vw,870px);height:auto;max-height:36vh;object-fit:contain;object-position:top left;opacity:1;filter:none}
+#screen[data-season="christmas"] .xmas-bottom{display:block;position:absolute;right:-.5%;bottom:8%;width:min(35vw,570px);height:auto;max-height:46vh;object-fit:contain;object-position:bottom right;opacity:1;filter:none}
+#screen[data-season="christmas"] .xmas-waves{display:block;position:absolute;bottom:-1px;left:0;width:100%;height:19%;opacity:1}
+#screen[data-season="christmas"] .christmas{display:none}
+#screen[data-season="christmas"] .quote-head{color:#d97815}
+#screen[data-season="christmas"] .quote-head:before{background:#d97815}
+#screen[data-season="christmas"] .thought-foot strong{color:#15734d}
+#screen[data-season="christmas"] .season-label{color:#15734d}
+#screen[data-season="christmas"] .quote-symbol{color:#15734d;opacity:.12}
+#screen[data-season="christmas"] footer{color:#f0f6eb;text-shadow:0 1px 2px rgba(0,0,0,.20)}
+#screen[data-season="christmas"] footer .pulse{background:#f5aa3a}
+#screen[data-theme="night"][data-season="christmas"] footer{color:#f7f2db}
+#screen[data-theme="night"][data-season="christmas"] .quote-head{color:#f7b958}
+#screen[data-theme="night"][data-season="christmas"] .thought-foot strong,#screen[data-theme="night"][data-season="christmas"] .season-label{color:#edd28c}
+#screen[data-theme="night"][data-season="christmas"] .quote-symbol{color:#edd28c;opacity:.12}
+#screen[data-season="christmas"] header,#screen[data-season="christmas"] main,#screen[data-season="christmas"] footer{z-index:3}
+#screen[data-season="christmas"] .season-decor{z-index:1}
+#screen[data-season="christmas"] .separation{z-index:2}
+#screen[data-season="christmas"] .xmas-waves{z-index:-1}
+/* Enfeites não cobrem a área de leitura ou a logo. */
+@media(max-width:900px){#screen[data-season="christmas"] .xmas-top{left:16%;width:50vw;max-height:28vh}#screen[data-season="christmas"] .xmas-bottom{width:34vw;max-height:33vh}#screen[data-season="christmas"] .xmas-waves{height:16%}}
+
 </style></head><body>
 <section id="screen" data-season="normal" data-theme="morning" data-quality="full" class="welcoming">
-<div class="season-decor" aria-hidden="true"><span class="piece carnival"></span><span class="piece carnival"></span><span class="piece carnival"></span><span class="piece carnival"></span><span class="piece easter"></span><span class="piece easter"></span><span class="piece easter"></span><span class="piece june"></span><span class="piece june"></span><span class="piece june"></span><span class="piece june"></span><span class="piece june"></span><img class="xmas-top" src="christmas_top.webp" alt=""><img class="xmas-bottom" src="christmas_bottom.webp" alt=""><span class="piece christmas"></span><span class="piece christmas"></span><span class="piece christmas"></span><span class="piece christmas"></span><span class="piece newyear"></span><span class="piece newyear"></span></div><div class="halo"></div><svg class="wave" viewBox="0 0 900 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 350 C220 170 360 500 600 210 S850 80 920 100"/><path d="M-20 395 C260 190 360 550 630 260 S860 110 930 145"/><path d="M-40 440 C260 250 420 580 660 320 S880 160 950 190"/></svg>
+<div class="season-decor" aria-hidden="true"><img class="xmas-top" src="natal_ramos.webp" alt=""><img class="xmas-bottom" src="natal_presentes.webp" alt=""><div class="xmas-waves" aria-hidden="true"><svg viewBox="0 0 1600 200" preserveAspectRatio="none" width="100%" height="100%"><defs><linearGradient id="xmasWaveGreen" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="#0f4b37"/><stop offset=".55" stop-color="#246c4e"/><stop offset="1" stop-color="#123f34"/></linearGradient><linearGradient id="xmasWaveLight" x1="0" x2="1"><stop offset="0" stop-color="#e4eacc"/><stop offset="1" stop-color="#c4d4ad"/></linearGradient></defs><path d="M0 72 C170 25 300 115 460 108 S740 170 960 105 S1260 25 1600 63 V200 H0Z" fill="url(#xmasWaveLight)"/><path d="M0 112 C240 90 310 175 575 154 S900 100 1080 124 S1390 100 1600 88 V200 H0Z" fill="url(#xmasWaveGreen)"/><path d="M0 108 C220 72 360 150 575 130 S945 95 1120 102 S1370 50 1600 70" stroke="#e9ca71" stroke-width="2.4" fill="none"/></svg></div><span class="piece carnival"></span><span class="piece carnival"></span><span class="piece carnival"></span><span class="piece carnival"></span><span class="piece easter"></span><span class="piece easter"></span><span class="piece easter"></span><span class="piece june"></span><span class="piece june"></span><span class="piece june"></span><span class="piece june"></span><span class="piece june"></span><span class="piece christmas"></span><span class="piece christmas"></span><span class="piece christmas"></span><span class="piece christmas"></span><span class="piece newyear"></span><span class="piece newyear"></span></div><div class="halo"></div><svg class="wave" viewBox="0 0 900 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 350 C220 170 360 500 600 210 S850 80 920 100"/><path d="M-20 395 C260 190 360 550 630 260 S860 110 930 145"/><path d="M-40 440 C260 250 420 580 660 320 S880 160 950 190"/></svg>
 <header><div><img id="logo" src="logo.png" alt="Logo Energisa"><span class="brandfallback" hidden>energisa</span></div><div class="overline">Juntos até o fim do ano <span id="year-tag">2026</span><div class="season-label" id="season-label"></div></div></header>
 <div class="separation"></div>
 <main><div class="left"><div class="eyebrow" id="prefix">Faltam</div><div class="countline"><span id="count">55</span><span id="unit" class="days">dias</span></div><div class="sweep"></div><div class="tagline" id="tagline">para mostrar a força do nosso time!</div></div>
