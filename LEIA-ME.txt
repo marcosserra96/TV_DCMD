@@ -2,7 +2,7 @@ CONTADOR ENERGISA — PROJETO INTEGRADO COM NATAL VERDE
 
 Arquivo de produção: index.html
 Simulador: demonstracao.html (abrir com ?teste=1 quando hospedado)
-Imagens natalinas: christmas_top.webp e christmas_bottom.webp
+Imagens natalinas: natal_ramos.webp (canto superior) e natal_presentes.webp (canto inferior)
 Logo: adicione sua logo.png nesta mesma pasta.
 
 O tema de Natal ativa automaticamente de 20 a 25 de dezembro, no fuso America/Sao_Paulo.
@@ -15,12 +15,20 @@ Depois, atualize o endereço no Live Website Viewer (ou force uma atualização 
 Apenas trocar os arquivos em seu computador NÃO atualiza um site já publicado.
 
 TESTE:
-No simulador, ajuste a data para 23/12/2026 e escolha o horário desejado.
+No simulador, use os botões de tema (Natal, Ano Novo, etc.) ou ajuste data e horário.
 Para ver o Natal após a vinheta de saudação, aguarde a animação terminar.
 
 OTIMIZAÇÃO:
 Imagens decorativas convertidas para WebP transparente, reduzindo o peso
 comparado aos PNGs originais para favorecer computadores mais modestos.
 
-Atenção: o navegador do ambiente de desenvolvimento bloqueou o teste visual.
-O comportamento no PowerPoint deve ser conferido após a publicação.
+TROCAR AS IMAGENS DE NATAL:
+Mantenha os mesmos nomes de arquivo e fundo transparente. O ramo deve encostar nas
+bordas de cima e ESQUERDA do arquivo (a página o espelha para o canto direito).
+Os presentes devem encostar na borda DIREITA.
+
+MANUTENÇÃO:
+index.html e demonstracao.html compartilham o mesmo visual. Ao alterar o estilo em um,
+repita no outro (a demonstração só acrescenta o painel de controles).
+
+Verificado no Chromium em 16:9, 4:3 e celular. Confira o resultado no PowerPoint após publicar.
